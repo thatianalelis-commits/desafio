@@ -8,12 +8,7 @@ Original file is located at
 
 
 
-"""#VACINAÇÃO
 
-Usando o conjunto de dados vacinacao_corrigido.csv, faça o que se pede:
-a. Configure seu Google Colab para viabilizar a criação do dashboard:
-!pip install -q streamlit
-"""
 
 #Instalar o Streamlit
 !pip install -q streamlit
