@@ -30,35 +30,25 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-"""c. Deixe configurado o layout da página para que o streamlit use a tela inteira.
-(Dica: use st.set_page_config() );
 
-"""
 
 st.set_page_config(
     page_title='Dashboard Vacinação COVID-19',
     layout='wide'
 )
 
-"""d. Crie uma variável df e atribua a mesma a leitura do arquivo de Vacinação.
 
-"""
 
 # Criar a variável df e carregar o arquivo CSV
 
 df = pd.read_csv('vacinacao.csv')
 
-"""e. Dê um nome para seu painel (Dica: use st.title() )."""
+
 
 #dar um título para o dashboard
 st.title('DASHVACINAÇÃO: Dados de Vacinação COVID-19 - 2021')
 
-"""2. Acerca dos dados, verifique:
-a. Ao acessar o conjunto de dados, verifique se existe a necessidade de realizar
-alguma limpeza nas colunas: date, total_vaccinations,
-people_fully_vaccinated e daily_vaccinations.
 
-"""
 
 df[['date',
     'total_vaccinations',
