@@ -209,10 +209,7 @@ fig2.update_traces(textinfo='label+percent+value')
 
 st.plotly_chart(fig2, use_container_width=True)
 
-"""c. Crie um gráfico de histograma, que mostra o quantitativo de vacinações
-diárias (daily_vaccinations) na ASIA e na CHINA. (dica: faça um filtro com
-('location == "ASIA" or location == "CHINA"').
-"""
+
 
 df_hist = df.query(
     'location == "ASIA" or location == "CHINA"'
