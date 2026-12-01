@@ -162,11 +162,6 @@ df[
 for pais in df['location'].unique():
     print(pais)
 
-"""3. Construindo gráficos:
-a. Crie um primeiro gráfico de linha, que visualize o Total de Vacinações por
-Data e Países - gráfico de série (use: total_vaccinations).
-
-"""
 
 fig1 = px.line(
     df,
