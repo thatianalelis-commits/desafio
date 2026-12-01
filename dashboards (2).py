@@ -185,8 +185,7 @@ fig1.update_layout(
 st.plotly_chart(fig1, use_container_width=True)
 
 """b. Crie um gráfico de pizza ou torta, que mostre as Pessoas Totalmente
-Vacinadas (people_fully_vaccinated) do Brasil, Índia e USA (dica: faça um
-filtro com ('location == "BRASIL" or location == "INDIA" or location ==
+Vacinadas (people_fully_vaccinated) do Brasil, Índia e USA (dica: faça um filtro com ('location == "BRASIL" or location == "INDIA" or location ==
 "UNITED STATES"').
 
 """
