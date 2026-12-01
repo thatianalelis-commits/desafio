@@ -18,12 +18,7 @@ a. Configure seu Google Colab para viabilizar a criação do dashboard:
 #Instalar o Streamlit
 !pip install -q streamlit
 
-"""b. Importe as seguintes bibliotecas:
-import pandas as pd
-import plotly.express as px
-import streamlit as st
 
-"""
 
 #Importar as bibliotecas
 import pandas as pd
