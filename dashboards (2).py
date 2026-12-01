@@ -100,9 +100,6 @@ df['daily_vaccinations'] = pd.to_numeric(
     errors='coerce'
 )
 
-"""b. Verifique se o conteúdo da coluna location precisa de ajustes (dica: Use
-df['location'].unique() para visualizar o conteúdo mais facilmente).
-"""
 
 df['location'].unique()
 
